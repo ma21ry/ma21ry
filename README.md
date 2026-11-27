@@ -1,5 +1,5 @@
 
-# Hi there, I'm Mari Ayman Alkhalaf 👋
+# Hi there, I'm Mari Alkhalaf 👋
 
 **Software Engineer | Aspiring AI Engineer**
 
